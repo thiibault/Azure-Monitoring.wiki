@@ -1,3 +1,9 @@
 * ### Function Email azure base :
 https://docs.microsoft.com/fr-fr/azure/logic-apps/tutorial-process-email-attachments-workflow
 
+### Understand the terms in your Azure usage and charges file
+https://docs.microsoft.com/en-us/azure/cost-management-billing/understand/understand-usage
+
+### Copy data from Azure Blob to Azure Database for PostgreSQL using Azure Data Factory
+https://techcommunity.microsoft.com/t5/azure-database-for-postgresql/copy-data-from-azure-blob-to-azure-database-for-postgresql-using/ba-p/1022220
+
