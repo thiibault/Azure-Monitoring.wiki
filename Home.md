@@ -7,3 +7,5 @@ https://docs.microsoft.com/en-us/azure/cost-management-billing/understand/unders
 ### Copy data from Azure Blob to Azure Database for PostgreSQL using Azure Data Factory
 https://techcommunity.microsoft.com/t5/azure-database-for-postgresql/copy-data-from-azure-blob-to-azure-database-for-postgresql-using/ba-p/1022220
 
+### Case Study: How To Copy Data From Azure Blob Storage (Source) To A SQL Database (Sink) Using Azure Data Factory
+https://k21academy.com/microsoft-azure/dp-203/copy-data-from-blob-storage-to-a-sql-database/
