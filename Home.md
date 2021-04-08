@@ -12,3 +12,6 @@ https://k21academy.com/microsoft-azure/dp-203/copy-data-from-blob-storage-to-a-s
 
 ### Quickstart: Configure Linux virtual machines in Azure using Ansible
 https://docs.microsoft.com/en-us/azure/developer/ansible/vm-configure?tabs=ansible
+
+### Microsoft Azure Guide
+https://docs.ansible.com/ansible/latest/scenario_guides/guide_azure.html
