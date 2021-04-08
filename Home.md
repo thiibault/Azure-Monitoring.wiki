@@ -9,3 +9,6 @@ https://techcommunity.microsoft.com/t5/azure-database-for-postgresql/copy-data-f
 
 ### Case Study: How To Copy Data From Azure Blob Storage (Source) To A SQL Database (Sink) Using Azure Data Factory
 https://k21academy.com/microsoft-azure/dp-203/copy-data-from-blob-storage-to-a-sql-database/
+
+### Quickstart: Configure Linux virtual machines in Azure using Ansible
+https://docs.microsoft.com/en-us/azure/developer/ansible/vm-configure?tabs=ansible
