@@ -15,3 +15,7 @@ https://docs.microsoft.com/en-us/azure/developer/ansible/vm-configure?tabs=ansib
 
 ### Microsoft Azure Guide
 https://docs.ansible.com/ansible/latest/scenario_guides/guide_azure.html
+
+### panda for python :
+https://pbpython.com/currency-cleanup.html
+https://pandas.pydata.org/pandas-docs/dev/reference/api/pandas.DataFrame.to_csv.html
