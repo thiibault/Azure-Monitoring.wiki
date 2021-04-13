@@ -22,3 +22,9 @@ https://pandas.pydata.org/pandas-docs/dev/reference/api/pandas.DataFrame.to_csv.
 
 ### azure data factory :
 https://docs.microsoft.com/fr-fr/azure/data-factory/how-to-create-event-trigger
+
+### Set up a GitHub Actions workflow to deploy your static website in Azure Storage
+https://docs.microsoft.com/fr-fr/azure/storage/blobs/storage-blobs-static-site-github-actions
+
+### node.js-express-webapp-to-linux-on-azure.yml
+https://github.com/microsoft/azure-pipelines-yaml/blob/master/templates/node.js-express-webapp-to-linux-on-azure.yml
