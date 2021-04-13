@@ -19,3 +19,6 @@ https://docs.ansible.com/ansible/latest/scenario_guides/guide_azure.html
 ### panda for python :
 https://pbpython.com/currency-cleanup.html
 https://pandas.pydata.org/pandas-docs/dev/reference/api/pandas.DataFrame.to_csv.html
+
+### azure data factory :
+https://docs.microsoft.com/fr-fr/azure/data-factory/how-to-create-event-trigger
