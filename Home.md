@@ -1,4 +1,4 @@
-* ### Function Email azure base :
+### Function Email azure base :
 https://docs.microsoft.com/fr-fr/azure/logic-apps/tutorial-process-email-attachments-workflow
 
 ### Understand the terms in your Azure usage and charges file
