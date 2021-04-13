@@ -28,3 +28,6 @@ https://docs.microsoft.com/fr-fr/azure/storage/blobs/storage-blobs-static-site-g
 
 ### node.js-express-webapp-to-linux-on-azure.yml
 https://github.com/microsoft/azure-pipelines-yaml/blob/master/templates/node.js-express-webapp-to-linux-on-azure.yml
+
+### Static website hosting in Azure Storage
+https://docs.microsoft.com/fr-fr/azure/storage/blobs/storage-blob-static-website
